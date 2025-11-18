@@ -4,7 +4,6 @@ import Image from "next/image";
 import { Teacher } from "@/types/teacher";
 import {
   FaBriefcase,
-  FaStar,
   FaGraduationCap,
   FaClock,
   FaCheckCircle,
@@ -105,15 +104,6 @@ export default function TeacherDetails() {
                     <div className="px-4 py-2 bg-blue-100 text-blue-800 rounded-full font-semibold">
                       {teacher.role || "Professional Teacher"}
                     </div>
-                  </div>
-
-                  <div className="flex justify-center lg:justify-start items-center gap-1 mb-6">
-                    {[...Array(5)].map((_, i) => (
-                      <FaStar key={i} className="text-yellow-400 text-xl" />
-                    ))}
-                    <span className="ml-2 text-gray-600 font-medium">
-                      5.0 (Premium Instructor)
-                    </span>
                   </div>
                 </div>
 
